@@ -1,0 +1,8 @@
+# QA screenshots and smoke-test artifacts (regenerable)
+scratch/*.png
+scratch/smoke.*
+scratch/shots*.cjs
+scratch/shots2.cjs
+scratch/shots3.cjs
+scratch/measure.cjs
+scratch/fill.cjs
